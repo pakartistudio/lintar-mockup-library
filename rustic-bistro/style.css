@@ -1,3 +1,4 @@
+@font-face{font-family:"Caveat";src:url('../_fonts/caveat.woff2') format('woff2');font-weight:400 700;font-display:swap}
 @font-face{font-family:"Fraunces";src:url('../_fonts/fraunces.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url('../_fonts/cormorant-garamond-italic.woff2') format('woff2');font-weight:300 700;font-style:italic;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url('../_fonts/cormorant-garamond.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap}
@@ -240,3 +241,36 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--amber);outline-o
 
 .kicker,.eyebrow,.hero h1 em,.track,.stamp b,.feel-grid .num,blockquote p,.menu-note,.map text{font-family:var(--ital);font-style:italic}
 .kicker,.eyebrow{font-size:1.35rem}.track{font-size:1.8rem}blockquote p{font-size:1.45rem}.hero h1 em{font-weight:500}
+
+/* v3: chalkboard menu */
+:root{--chalk:"Caveat","Bradley Hand","Segoe Script",cursive}
+section[id]{scroll-margin-top:84px}
+.board-frame{max-width:1100px;margin:0 auto;padding:16px;background:linear-gradient(135deg,#6a4529,#4a2f1d 50%,#6a4529);border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 2px rgba(255,255,255,.08)}
+.board{background:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.07),transparent 60%),repeating-linear-gradient(8deg,rgba(255,255,255,.015) 0 3px,transparent 3px 7px),#1d221c;border-radius:3px;padding:clamp(24px,4.5vw,56px);color:#f3efe0;box-shadow:inset 0 0 60px rgba(0,0,0,.6);font-family:var(--chalk)}
+.b-title{font-family:var(--chalk);font-weight:700;font-size:clamp(2.6rem,6vw,4.4rem);text-align:center;color:#f7f2e2;margin:0 0 .3em;line-height:1;text-shadow:0 0 1px #fff}
+.b-title::after{content:"";display:block;width:min(260px,60%);height:4px;margin:12px auto 0;background:#f3efe0;opacity:.7;border-radius:3px;transform:rotate(-.6deg)}
+.b-cols{display:grid;grid-template-columns:1fr 1fr;gap:10px clamp(28px,5vw,72px)}
+.board h4{font:700 1.9rem/1 var(--chalk);color:var(--amber);margin:1.1em 0 .5em;letter-spacing:.02em}
+.b-list{list-style:none;margin:0;padding:0}
+.b-list li{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;column-gap:8px;margin-bottom:.9em}
+.nm{font:600 1.55rem/1.15 var(--chalk);color:#f7f2e2}
+.ld{border-bottom:2px dotted rgba(243,239,224,.5);transform:translateY(-5px);min-width:14px}
+.pr{font:700 1.6rem/1 var(--chalk);color:var(--amber)}
+.ds{grid-column:1/-1;font:400 1.2rem/1.25 var(--chalk);font-style:normal;color:#c9cfbb;margin-top:1px}
+.b-foot{margin:1.4em 0 0;text-align:center;font:400 1.4rem var(--chalk);color:#c9cfbb;border-top:2px dashed rgba(243,239,224,.3);padding-top:14px}
+.menu-side{max-width:1100px;margin:44px auto 0;display:grid;grid-template-columns:.8fr 1.4fr;gap:36px;align-items:start}
+.season{background:var(--linen);color:var(--ink);padding:28px 26px;border-radius:2px;transform:rotate(-1.2deg);box-shadow:0 14px 30px rgba(0,0,0,.35);position:relative;background-image:var(--linen-tex)}
+.season::before{content:"";position:absolute;top:-12px;left:50%;width:70px;height:24px;background:rgba(217,154,61,.7);transform:translateX(-50%) rotate(2deg)}
+.s-tag{font:700 1.3rem var(--chalk);color:var(--wine);margin:0}
+.season h3{margin:.1em 0 .6em}
+.season ul{list-style:none;padding:0;margin:0 0 .8em}
+.season li{padding:8px 0;border-bottom:1px solid rgba(74,47,29,.2);font-size:.98rem}
+.season b{font-family:var(--serif);color:var(--green)}
+.pins{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pin{margin:0;background:#f6efdc;padding:8px 8px 6px;box-shadow:0 10px 22px rgba(0,0,0,.35);transform:rotate(-1.5deg)}
+.pin:nth-child(even){transform:rotate(1.4deg)}
+.pin img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pin figcaption{font:600 1.25rem var(--chalk);color:var(--wood);text-align:center;padding-top:4px}
+.feel-grid .ear{width:26px;height:52px;color:var(--amber);display:block;margin-bottom:12px}
+@media(max-width:820px){.menu-side{grid-template-columns:1fr}.season{transform:none;max-width:520px;margin:0 auto}}
+@media(max-width:700px){.b-cols{grid-template-columns:1fr}.pins{grid-template-columns:repeat(2,1fr)}.nm{font-size:1.4rem}.menu::before{display:none}}

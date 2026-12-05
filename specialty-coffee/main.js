@@ -19,15 +19,4 @@
   }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
   els.forEach(function (e, i) { e.style.setProperty('--d', (i % 4) * 70 + 'ms'); io.observe(e); });
 
-  // signature: coffee bags tilt toward the pointer
-  if (matchMedia('(hover: hover)').matches) {
-    document.querySelectorAll('.bag-card').forEach(function (c) {
-      var p = c.querySelector('.pouch');
-      c.addEventListener('pointermove', function (ev) {
-        var r = c.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width - .5, y = (ev.clientY - r.top) / r.height - .5;
-        p.style.transform = 'rotateY(' + x * 14 + 'deg) rotateX(' + -y * 10 + 'deg) translateY(-6px)';
-      });
-      c.addEventListener('pointerleave', function () { p.style.transform = ''; });
-    });
-  }
 })();

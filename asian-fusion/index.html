@@ -69,35 +69,52 @@
   </div>
 </section>
 
+<div class="pat" aria-hidden="true"></div>
 <section class="menu" id="menu">
   <div class="sec-head reveal">
     <p class="kicker">From the kitchen</p>
-    <h2>Dishes people come back for</h2>
+    <h2>Pick your heat, then your dish</h2>
+    <p class="note">Spice level is your call. Tell us gentle, medium or northern when you order.</p>
   </div>
-  <div class="dishes">
-    <article class="dish reveal">
+  <div class="chips" id="chips" role="group" aria-label="Filter dishes by spice level">
+    <button type="button" class="chip on" data-f="all">All dishes</button>
+    <button type="button" class="chip" data-f="0">Mild</button>
+    <button type="button" class="chip" data-f="1">Gentle</button>
+    <button type="button" class="chip" data-f="2">Medium</button>
+    <button type="button" class="chip" data-f="3">Northern hot</button>
+  </div>
+  <div class="dishes" id="dishes">
+    <article class="dish reveal" data-spice="2">
       <div class="dish-img"><img data-swap="photo1" src="assets/01.jpg" width="1600" height="1067" loading="lazy" alt="Khao soi gai"></div>
-      <div class="dish-body"><span class="label">Chef's pick</span><h3>Khao soi gai</h3><p>Chiang Mai coconut curry noodles, braised chicken leg, crisp egg noodles, pickled mustard greens.</p></div>
+      <div class="dish-body"><div class="dish-top"><span class="label">Chef's pick</span><span class="spice" role="img" aria-label="Spice level 2 of 3"><i class="on"></i><i class="on"></i><i></i></span></div><h3>Khao soi gai</h3><p>Chiang Mai coconut curry noodles, braised chicken leg, crisp egg noodles, pickled mustard greens.</p></div>
     </article>
-    <article class="dish reveal">
+    <article class="dish reveal" data-spice="1">
       <div class="dish-img"><img data-swap="photo2" src="assets/02.jpg" width="1600" height="1067" loading="lazy" alt="Pad thai goong"></div>
-      <div class="dish-body"><span class="label">Best seller</span><h3>Pad thai goong</h3><p>Rice noodles, tamarind, king prawns, tofu, bean sprouts and roasted peanuts.</p></div>
+      <div class="dish-body"><div class="dish-top"><span class="label">Best seller</span><span class="spice" role="img" aria-label="Spice level 1 of 3"><i class="on"></i><i></i><i></i></span></div><h3>Pad thai goong</h3><p>Rice noodles, tamarind, king prawns, tofu, bean sprouts and roasted peanuts.</p></div>
     </article>
-    <article class="dish reveal">
+    <article class="dish reveal" data-spice="2">
       <div class="dish-img"><img data-swap="photo3" src="assets/03.jpg" width="1600" height="1067" loading="lazy" alt="Gaeng keow wan"></div>
-      <div class="dish-body"><span class="label hot">Spicy</span><h3>Gaeng keow wan</h3><p>Green curry with Thai basil, apple eggplant and bamboo, served with jasmine rice.</p></div>
+      <div class="dish-body"><div class="dish-top"><span class="label hot">Spicy</span><span class="spice" role="img" aria-label="Spice level 2 of 3"><i class="on"></i><i class="on"></i><i></i></span></div><h3>Gaeng keow wan</h3><p>Green curry with Thai basil, apple eggplant and bamboo, served with jasmine rice.</p></div>
     </article>
-    <article class="dish reveal">
+    <article class="dish reveal" data-spice="3">
       <div class="dish-img"><img data-swap="photo8" src="assets/08.jpg" width="1067" height="1600" loading="lazy" alt="Pad kra pao in a flaming wok"></div>
-      <div class="dish-body"><span class="label hot">Fire</span><h3>Pad kra pao</h3><p>Holy basil and bird's eye chilli, tossed in a roaring wok. Add a crispy fried egg.</p></div>
+      <div class="dish-body"><div class="dish-top"><span class="label hot">Fire</span><span class="spice" role="img" aria-label="Spice level 3 of 3"><i class="on"></i><i class="on"></i><i class="on"></i></span></div><h3>Pad kra pao</h3><p>Holy basil and bird's eye chilli, tossed in a roaring wok. Add a crispy fried egg.</p></div>
     </article>
-    <article class="dish reveal">
+    <article class="dish reveal" data-spice="3">
+      <div class="dish-img dish-pat" aria-hidden="true"></div>
+      <div class="dish-body"><div class="dish-top"><span class="label hot">Northern</span><span class="spice" role="img" aria-label="Spice level 3 of 3"><i class="on"></i><i class="on"></i><i class="on"></i></span></div><h3>Sai ua</h3><p>Chiang Mai herb sausage grilled over coals, lemongrass, galangal and kaffir lime.</p></div>
+    </article>
+    <article class="dish reveal" data-spice="1">
+      <div class="dish-img dish-pat" aria-hidden="true"></div>
+      <div class="dish-body"><div class="dish-top"><span class="label">Dip</span><span class="spice" role="img" aria-label="Spice level 1 of 3"><i class="on"></i><i></i><i></i></span></div><h3>Nam prik ong</h3><p>Tomato and pork chilli dip with crisp vegetables and sticky rice.</p></div>
+    </article>
+    <article class="dish reveal" data-spice="0">
       <div class="dish-img"><img data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" loading="lazy" alt="Khao niao mamuang"></div>
-      <div class="dish-body"><span class="label">Sweet</span><h3>Khao niao mamuang</h3><p>Warm sticky rice, ripe mango, salted coconut cream and toasted mung beans.</p></div>
+      <div class="dish-body"><div class="dish-top"><span class="label">Sweet</span><span class="spice" role="img" aria-label="Spice level 0 of 3"><i></i><i></i><i></i></span></div><h3>Khao niao mamuang</h3><p>Warm sticky rice, ripe mango, salted coconut cream and toasted mung beans.</p></div>
     </article>
-    <article class="dish reveal">
+    <article class="dish reveal" data-spice="0">
       <div class="dish-img"><img data-swap="photo7" src="assets/07.jpg" width="1067" height="1600" loading="lazy" alt="Cha yen"></div>
-      <div class="dish-body"><span class="label">Cold</span><h3>Cha yen</h3><p>Strong Thai tea over ice, finished with a ribbon of cold milk.</p></div>
+      <div class="dish-body"><div class="dish-top"><span class="label">Cold</span><span class="spice" role="img" aria-label="Spice level 0 of 3"><i></i><i></i><i></i></span></div><h3>Cha yen</h3><p>Strong Thai tea over ice, finished with a ribbon of cold milk.</p></div>
     </article>
   </div>
   <p class="center reveal"><a class="btn" href="#book">Reserve for dinner</a></p>
@@ -109,9 +126,9 @@
       <p class="kicker light">Why Baan Lanna</p>
       <h2>Every table is a woven piece.</h2>
       <div class="threads">
-        <div class="thread"><span class="n">01</span><h3>Pattern with a meaning</h3><p>The diamonds on our walls are northern textile motifs. Each one stands for a house, a family, a welcome.</p></div>
-        <div class="thread"><span class="n">02</span><h3>Heat you can steer</h3><p>Tell us gentle, medium or northern. We cook it your way and bring the chilli on the side.</p></div>
-        <div class="thread"><span class="n">03</span><h3>Made to share</h3><p>Order a curry, a salad, a wok dish and a bowl of sticky rice for the middle. Pass it around.</p></div>
+        <div class="thread"><h3>Pattern with a meaning</h3><p>The diamonds on our walls are northern textile motifs. Each one stands for a house, a family, a welcome.</p></div>
+        <div class="thread"><h3>Heat you can steer</h3><p>Tell us gentle, medium or northern. We cook it your way and bring the chilli on the side.</p></div>
+        <div class="thread"><h3>Made to share</h3><p>Order a curry, a salad, a wok dish and a bowl of sticky rice for the middle. Pass it around.</p></div>
       </div>
     </div>
     <figure class="feel-img reveal"><img data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" loading="lazy" alt="The dining room with woven wall hangings and rattan lamps"></figure>
@@ -131,8 +148,9 @@
   </div>
 </section>
 
+<div class="pat" aria-hidden="true"></div>
 <section class="reviews" id="reviews">
-  <div class="sec-head reveal"><p class="kicker">Kind words</p><h2>From our tables</h2><p class="note">Sample reviews for this mockup (fictional).</p></div>
+  <div class="sec-head reveal"><p class="kicker">Kind words</p><h2>From our tables</h2></div>
   <div class="quotes">
     <blockquote class="reveal"><p>The khao soi tasted like a street corner in Chiang Mai. I came back two nights in a row.</p><cite>Sample guest, Fitzroy</cite></blockquote>
     <blockquote class="reveal"><p>Loud colours, warm staff and a green curry with real heat. The whole room feels like a festival.</p><cite>Sample guest, Collingwood</cite></blockquote>
@@ -163,6 +181,7 @@
   </div>
 </section>
 
+<div class="pat" aria-hidden="true"></div>
 <section class="visit" id="visit">
   <div class="visit-copy reveal">
     <p class="kicker">Visit us</p>

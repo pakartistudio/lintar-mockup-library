@@ -10,4 +10,8 @@
     els.forEach(function(e){io.observe(e)});
   }else els.forEach(function(e){e.classList.add('in')});
   d.querySelectorAll('[data-set]').forEach(function(s){s.addEventListener('click',function(){r.setAttribute('data-palette',s.getAttribute('data-set'))})});
+  var ch=d.querySelectorAll('.chip'),ds=d.querySelectorAll('.dish');
+  ch.forEach(function(c){c.addEventListener('click',function(){
+    ch.forEach(function(x){x.classList.toggle('on',x===c)});var f=c.getAttribute('data-f');
+    ds.forEach(function(x){x.hidden=!(f==='all'||x.getAttribute('data-spice')===f)});});});
 })();

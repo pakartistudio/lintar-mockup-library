@@ -17,7 +17,7 @@
     <span data-swap="name">Salt and Palm Cafe</span>
   </a>
   <nav class="links" id="links" aria-label="Main">
-    <a href="#story">Story</a><a href="#menu">Menu</a><a href="#feel">The vibe</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+    <a href="#morning">Sunrise</a><a href="#midday">Midday</a><a href="#sunset">Sunset</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
     <a class="btn btn-sm" href="#book">Book a table</a>
   </nav>
   <button class="burger" id="burger" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span><span></span></button>
@@ -36,6 +36,7 @@
       <a class="btn" href="#book">Reserve a table</a>
       <a class="btn btn-ghost" href="#menu">See the menu</a>
     </div>
+    <ol class="day" aria-label="The day at the cafe"><li><a href="#morning"><b>6 am</b> Sunrise</a></li><li><a href="#midday"><b>12 pm</b> Midday</a></li><li><a href="#sunset"><b>4 pm</b> Sunset</a></li></ol>
     <p class="hours-pill"><span class="dot"></span> Open daily <b data-swap="hours">6 am to 3 pm</b></p>
   </div>
   <svg class="waves" viewBox="0 0 2880 160" preserveAspectRatio="none" aria-hidden="true">
@@ -45,76 +46,64 @@
   </svg>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="track">
-  <span>Flat white</span><i>&#10087;</i><span>Smoothie bowls</span><i>&#10087;</i><span>Salt-crust toast</span><i>&#10087;</i><span>Cold brew</span><i>&#10087;</i><span>Fresh mango</span><i>&#10087;</i><span>Barefoot friendly</span><i>&#10087;</i>
-  <span>Flat white</span><i>&#10087;</i><span>Smoothie bowls</span><i>&#10087;</i><span>Salt-crust toast</span><i>&#10087;</i><span>Cold brew</span><i>&#10087;</i><span>Fresh mango</span><i>&#10087;</i><span>Barefoot friendly</span><i>&#10087;</i>
-</div></div>
-
-<section class="story sec" id="story">
-  <div class="wrap two">
-    <figure class="portrait reveal">
-      <img data-swap="photo7" src="assets/07.jpg" width="1067" height="1600" alt="A surfboard leaning against the cafe wall, with the beach behind" loading="lazy">
-      <figcaption class="stamp">Est. by the water</figcaption>
-    </figure>
-    <div class="reveal">
-      <p class="eyebrow">Our story</p>
+<section class="chap c-left" id="morning">
+  <img class="chap-bg" data-swap="photo7" src="assets/07.jpg" width="1600" height="1067" alt="A surfboard leaning against the cafe wall, with the beach behind" loading="lazy">
+  <div class="chap-shade"></div>
+  <div class="chap-in">
+    <div class="chap-card">
+      <p class="clock">6:00 am &middot; First light</p>
       <h2>A shack, a surfboard and a very good coffee.</h2>
-      <p>Salt and Palm began as a hatch window and four wicker chairs facing the break. The idea was simple: make the kind of breakfast you want after a dawn swim, and serve it where the sand is still on your feet.</p>
-      <p>Today the terrace is bigger, the beans are roasted down the road, and the fruit comes in each morning. Nothing else has changed. Shoes are optional, towels are welcome, and nobody is in a hurry.</p>
-      <ul class="facts">
-        <li><b>20 steps</b> to the sand</li>
-        <li><b>Dogs</b> welcome on the terrace</li>
-        <li><b>Dawn</b> coffee from <span data-swap="hours">6 am</span></li>
-      </ul>
+      <p>Salt and Palm began as a hatch window and four wicker chairs facing the break. Make the breakfast you want after a dawn swim, and serve it where the sand is still on your feet.</p>
+      <ul class="chap-items"><li><img data-swap="photo8" src="assets/08.jpg" width="1067" height="1600" alt="Smashed avocado on sourdough with poached eggs and lime" loading="lazy"><div><h3>Tidepool Toast</h3><p>Smashed avocado, poached eggs, feta, micro herbs, lime.</p></div></li><li><img data-swap="photo2" src="assets/02.jpg" width="1600" height="1067" alt="Berry smoothie bowl with banana, granola and mango" loading="lazy"><div><h3>Sunrise Bowl</h3><p>Pitaya and berry blend, banana, toasted granola, coconut.</p></div></li></ul>
     </div>
   </div>
 </section>
-
+<section class="chap c-right" id="midday">
+  <img class="chap-bg" data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Platter of mango, papaya, kiwi and berries" loading="lazy">
+  <div class="chap-shade"></div>
+  <div class="chap-in">
+    <div class="chap-card">
+      <p class="clock">12:00 pm &middot; High sun</p>
+      <h2>Fruit arrives in the morning, gone by the afternoon.</h2>
+      <p>The terrace is bigger now, the beans are roasted down the road and the fruit comes in each morning. Shoes are optional, towels are welcome, and nobody is in a hurry.</p>
+      <ul class="chap-items"><li><img data-swap="photo3" src="assets/03.jpg" width="1600" height="1067" alt="Grilled fish on a crisp salad with lime" loading="lazy"><div><h3>Catch of the Day</h3><p>Char-grilled local fish, shaved fennel, radish, citrus oil.</p></div></li><li><img data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Mango, papaya, passionfruit and kiwi platter" loading="lazy"><div><h3>Tropic Platter</h3><p>Mango, papaya, passionfruit, kiwi, mint. Made for sharing.</p></div></li></ul>
+    </div>
+  </div>
+</section>
+<section class="chap c-left" id="sunset">
+  <img class="chap-bg" data-swap="photo6" src="assets/06.jpg" width="1600" height="1067" alt="Terrace tables at sunset with the coast skyline" loading="lazy">
+  <div class="chap-shade"></div>
+  <div class="chap-in">
+    <div class="chap-card">
+      <p class="clock">4:00 pm &middot; Golden hour</p>
+      <h2>No music louder than the waves.</h2>
+      <p>The playlist stays low and sunny while the sky turns. Dogs are welcome on the terrace, and the floor is swept twice a day for your sandy feet.</p>
+      <ul class="chap-items"><li><img data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" alt="Tall glass of iced coffee with milk swirling in" loading="lazy"><div><h3>Salt Swirl Cold Brew</h3><p>Slow-steeped for 18 hours, a pour of oat milk, a pinch of sea salt.</p></div></li><li><img data-swap="photo1" src="assets/01.jpg" width="1600" height="1067" alt="Wicker chairs on the terrace above the beach" loading="lazy"><div><h3>The terrace</h3><p>Window and terrace tables fill early on weekends, so book ahead.</p></div></li></ul>
+    </div>
+  </div>
+</section>
 <section class="menu sec" id="menu">
   <div class="wrap">
     <p class="eyebrow center">From the hatch</p>
-    <h2 class="center">What we are known for</h2>
-    <div class="dishes">
-      <article class="dish reveal"><img data-swap="photo8" src="assets/08.jpg" width="1067" height="1600" alt="Smashed avocado on sourdough with poached eggs and lime" loading="lazy"><div><h3>Tidepool Toast</h3><p>Smashed avocado, poached eggs, feta, micro herbs, lime.</p><span class="tag">Breakfast fave</span></div></article>
-      <article class="dish reveal"><img data-swap="photo2" src="assets/02.jpg" width="1600" height="1067" alt="Berry smoothie bowl with banana, granola and mango" loading="lazy"><div><h3>Sunrise Bowl</h3><p>Pitaya and berry blend, banana, toasted granola, coconut.</p><span class="tag">Plant based</span></div></article>
-      <article class="dish reveal"><img data-swap="photo3" src="assets/03.jpg" width="1600" height="1067" alt="Grilled fish on a crisp salad with lime" loading="lazy"><div><h3>Catch of the Day</h3><p>Char-grilled local fish, shaved fennel, radish, citrus oil.</p><span class="tag">Lunch</span></div></article>
-      <article class="dish reveal"><img data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" alt="Tall glass of iced coffee with milk swirling in" loading="lazy"><div><h3>Salt Swirl Cold Brew</h3><p>Slow-steeped for 18 hours, a pour of oat milk, a pinch of sea salt.</p><span class="tag">Cold</span></div></article>
-      <article class="dish reveal"><img data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Platter of mango, papaya, kiwi and berries" loading="lazy"><div><h3>Tropic Platter</h3><p>Mango, papaya, passionfruit, kiwi, mint. Made for sharing.</p><span class="tag">Share</span></div></article>
+    <h2 class="center">The day, on a menu</h2>
+    <div class="mcols">
+      <div class="mcol"><h3><span>6 am</span> Morning</h3>
+        <p class="mi"><b>Tidepool Toast</b> <i class="tag">Breakfast fave</i><br>Smashed avocado, poached eggs, feta, micro herbs, lime.</p>
+        <p class="mi"><b>Sunrise Bowl</b> <i class="tag">Plant based</i><br>Pitaya and berry blend, banana, toasted granola, coconut.</p></div>
+      <div class="mcol"><h3><span>12 pm</span> Midday</h3>
+        <p class="mi"><b>Catch of the Day</b> <i class="tag">Lunch</i><br>Char-grilled local fish, shaved fennel, radish, citrus oil.</p>
+        <p class="mi"><b>Tropic Platter</b> <i class="tag">Share</i><br>Mango, papaya, passionfruit, kiwi, mint. Made for sharing.</p></div>
+      <div class="mcol"><h3><span>4 pm</span> Golden hour</h3>
+        <p class="mi"><b>Salt Swirl Cold Brew</b> <i class="tag">Cold</i><br>Slow-steeped for 18 hours, a pour of oat milk, a pinch of sea salt.</p>
+        <p class="mi"><b>Flat white and fresh juice</b><br>Ask at the hatch.</p></div>
     </div>
     <p class="center note">Full menu and prices on the day, ask at the hatch.</p>
   </div>
 </section>
 
-<section class="feel sec" id="feel">
-  <div class="wrap">
-    <p class="eyebrow center">How it feels</p>
-    <h2 class="center">Four things we never rush</h2>
-    <div class="feel-grid">
-      <div class="card reveal"><span class="ico">&#9728;</span><h3>The first light</h3><p>Doors open at dawn. Watch the sun clear the horizon with a hot coffee in your hands.</p></div>
-      <div class="card reveal"><span class="ico">&#127754;</span><h3>The sound of the shore</h3><p>No music louder than the waves. Our playlist stays low and sunny.</p></div>
-      <div class="card reveal"><span class="ico">&#128099;</span><h3>The sandy feet rule</h3><p>Come as you are: wet hair, bare feet, board shorts. The floor is swept twice a day for you.</p></div>
-      <div class="card reveal"><span class="ico">&#127817;</span><h3>The fruit run</h3><p>Fruit arrives each morning and is gone by the afternoon. When it is out, it is out.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="gallery sec" id="gallery">
-  <div class="wrap">
-    <p class="eyebrow center">Around the terrace</p>
-    <h2 class="center">Golden hour, every day</h2>
-    <div class="mosaic">
-      <img class="m1 reveal" data-swap="photo6" src="assets/06.jpg" width="1600" height="1067" alt="Terrace tables at sunset with the coast skyline" loading="lazy">
-      <img class="m2 reveal" data-swap="photo1" src="assets/01.jpg" width="1600" height="1067" alt="Wicker chairs on the terrace above the beach" loading="lazy">
-      <img class="m3 reveal" data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" alt="Iced coffee on a sunny table" loading="lazy">
-      <img class="m4 reveal" data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Fresh tropical fruit platter" loading="lazy">
-      <img class="m5 reveal" data-swap="photo8" src="assets/08.jpg" width="1067" height="1600" alt="Avocado toast with poached eggs" loading="lazy">
-    </div>
-  </div>
-</section>
-
 <section class="reviews sec" id="reviews">
   <div class="wrap">
-    <p class="eyebrow center">Kind words (sample reviews)</p>
+    <p class="eyebrow center">Kind words</p>
     <h2 class="center">Sand in the shoes, smile on the face</h2>
     <div class="rev-grid">
       <blockquote class="reveal"><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Best sunrise coffee on the coast. We sat for two hours and nobody minded.</p><cite>Jess, local</cite></blockquote>

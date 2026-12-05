@@ -6,7 +6,7 @@
 <title>Little Crumb Bakehouse | Sydney brunch and bakery (mockup)</title>
 <meta name="description" content="Mockup: Little Crumb Bakehouse, a pastel brunch and bakery in Sydney. Fictional business.">
 <meta name="robots" content="noindex">
-<link rel="preload" as="image" href="assets/01.jpg">
+<link rel="preload" as="image" href="assets/02.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,7 +15,7 @@
 <header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="Little Crumb Bakehouse home"><span class="brand-dot" aria-hidden="true"></span><span data-swap="name">Little Crumb Bakehouse</span></a>
   <nav class="links" id="links" aria-label="Main">
-    <a href="#menu">Menu</a><a href="#story">Our story</a><a href="#bake">The day's bake</a><a href="#reviews">Kind words</a><a href="#visit">Visit</a>
+    <a href="#bake">Today's bake</a><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#reviews">Kind words</a><a href="#visit">Visit</a>
     <a class="btn btn-sm" href="#book">Book a table</a>
   </nav>
   <button class="burger" id="burger" aria-expanded="false" aria-controls="links"><span class="sr">Menu</span><i></i><i></i></button>
@@ -28,7 +28,7 @@
     <div class="hero-copy">
       <p class="kicker pop">Brunch &amp; bakery in <span data-swap="city">Sydney</span></p>
       <h1>Good mornings <em>start here.</em></h1>
-      <p class="lead">Butter-laminated croissants, slow sourdough and pancakes piled high, baked from 5 am and served under the striped awning.</p>
+      <p class="lead">Butter-laminated croissants, slow sourdough and pancakes piled high, baked early and served under the striped awning.</p>
       <div class="cta-row">
         <a class="btn" href="#book">Book a table</a>
         <a class="btn btn-ghost" href="#menu">See the menu</a>
@@ -36,94 +36,75 @@
       <p class="hours-chip"><span class="pulse" aria-hidden="true"></span>Open today <strong data-swap="hours">7 am to 2 pm</strong></p>
     </div>
     <div class="hero-art">
-      <div class="blob blob-main"><img data-swap="hero" src="assets/01.jpg" width="1600" height="1067" alt="A plate of golden croissants beside a pink latte"></div>
-      <div class="blob blob-small"><img data-swap="photo6" src="assets/06.jpg" width="1600" height="1067" alt="Pink bakehouse shopfront with a yellow striped awning" loading="eager"></div>
-      <span class="sticker s1" aria-hidden="true">fresh<br>daily</span>
-    </div>
-  </div>
-</section>
-
-<div class="marquee" aria-hidden="true"><div class="track">
-  <span>Butter croissants</span><b>&#10047;</b><span>Sourdough</span><b>&#10047;</b><span>Almond danishes</span><b>&#10047;</b><span>Ricotta pancakes</span><b>&#10047;</b><span>Flat whites</span><b>&#10047;</b><span>Jam doughnuts</span><b>&#10047;</b>
-  <span>Butter croissants</span><b>&#10047;</b><span>Sourdough</span><b>&#10047;</b><span>Almond danishes</span><b>&#10047;</b><span>Ricotta pancakes</span><b>&#10047;</b><span>Flat whites</span><b>&#10047;</b><span>Jam doughnuts</span><b>&#10047;</b>
-</div></div>
-
-<section class="story" id="story">
-  <div class="wrap two">
-    <figure class="portrait reveal"><img data-swap="photo7" src="assets/07.jpg" width="1067" height="1600" alt="Latte with leaf art in a blush pink cup" loading="lazy"><figcaption class="tag">Poured at 7 am, still warm at 2</figcaption></figure>
-    <div class="reveal">
-      <p class="kicker">Our story</p>
-      <h2>A tiny oven, a big sweet tooth.</h2>
-      <p>Little Crumb started as one bench, one oven and a stubborn love of laminated dough. Today the dough still rests overnight, the jam is still cooked in small pots, and the first tray is still out before the street wakes up.</p>
-      <p>We bake for slow weekend brunches and for the quick coffee-and-pastry on the way to work. Come as you are, stay as long as the pot of tea lasts.</p>
-      <ul class="facts">
-        <li><strong>5 am</strong> first tray</li>
-        <li><strong>48 h</strong> dough rest</li>
-        <li><strong>0</strong> shortcuts</li>
-      </ul>
+      <div class="board" id="bake" role="region" aria-labelledby="bake-h">
+        <span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span>
+        <h2 id="bake-h">Today's bake</h2>
+        <p class="board-sub">Come at the right minute and meet the tray.</p>
+        <ol class="times">
+          <li><time>5:30</time><div><b>Sourdough</b><span>Loaves out, crust still crackling</span></div></li>
+          <li><time>7:00</time><div><b>Croissants and danishes</b><span>First butter trays into the glass case</span></div></li>
+          <li><time>9:30</time><div><b>Pancake stacks</b><span>Brunch is on, flat whites poured long</span></div></li>
+          <li><time>12:00</time><div><b>Last trays</b><span>Final danishes and whatever loaves are left</span></div></li>
+        </ol>
+      </div>
+      <figure class="polaroid p1"><img data-swap="hero" src="assets/02.jpg" width="1600" height="1067" alt="Sourdough loaves cooling on a wooden shelf" fetchpriority="high"><figcaption>Fresh from the oven</figcaption></figure>
+      <figure class="polaroid p2"><img data-swap="photo6" src="assets/06.jpg" width="1600" height="1067" alt="Pink bakehouse shopfront with a yellow striped awning" loading="lazy"><figcaption>That's us</figcaption></figure>
+      <figure class="polaroid p3"><img data-swap="photo8" src="assets/08.jpg" width="1067" height="1600" alt="Pink blossoms in a glass jar on a sunny table" loading="lazy"><figcaption>Flowers on every table</figcaption></figure>
     </div>
   </div>
 </section>
 
 <section class="menu" id="menu">
   <div class="wrap">
-    <div class="head reveal"><p class="kicker">Menu highlights</p><h2>What everyone orders</h2><p class="sub">A taste of the board. The full menu changes with the season.</p></div>
-    <div class="cards">
-      <article class="card c1 reveal"><div class="ph"><img data-swap="photo1" src="assets/01.jpg" width="1600" height="1067" alt="Butter croissants on a plate" loading="lazy"></div><span class="badge">Baker's pick</span><h3>Little Crumb Butter Croissant</h3><p>Seventy-two flaky layers, shattering gold outside, soft honeycomb inside.</p></article>
-      <article class="card c2 reveal"><div class="ph"><img data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" alt="Avocado toast with tomatoes and feta" loading="lazy"></div><span class="badge">Savoury</span><h3>Garden Smash on Sourdough</h3><p>Smashed avocado, blistered cherry tomato, whipped feta, micro herbs.</p></article>
-      <article class="card c3 reveal"><div class="ph"><img data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Pancakes with strawberries and pistachio" loading="lazy"></div><span class="badge">Sweet</span><h3>Strawberry Cloud Pancakes</h3><p>Fluffy stack, whipped cream, berries, pistachio crumb and warm maple.</p></article>
-      <article class="card c4 reveal"><div class="ph"><img data-swap="photo2" src="assets/02.jpg" width="1600" height="1067" alt="Sourdough loaves on a wooden shelf" loading="lazy"></div><span class="badge">Take home</span><h3>Wildflower Sourdough Loaf</h3><p>Long-fermented, crackly crust. Sold whole or sliced until it's gone.</p></article>
-      <article class="card c5 reveal"><div class="ph"><img data-swap="photo3" src="assets/03.jpg" width="1600" height="1067" alt="Pastry display case with danishes" loading="lazy"></div><span class="badge">Case</span><h3>Almond &amp; Plum Danish</h3><p>Frangipane, roasted plum and flaked almonds on a buttery crown.</p></article>
-      <article class="card c6 reveal"><div class="ph"><img data-swap="photo7" src="assets/07.jpg" width="1067" height="1600" alt="Latte with leaf art" loading="lazy"></div><span class="badge">Coffee</span><h3>Blush Flat White</h3><p>Silky milk, a leaf on top, served in our pink cups.</p></article>
+    <div class="head"><p class="kicker">The pastel board</p><h2>What everyone orders</h2><p class="sub">The menu changes with the season. Pick a tab.</p></div>
+    <div class="tabs" role="tablist" aria-label="Menu sections">
+      <button role="tab" id="tab-sweet" class="on" aria-selected="true" aria-controls="p-sweet" data-p="sweet">Sweet</button>
+      <button role="tab" id="tab-savoury" aria-selected="false" aria-controls="p-savoury" data-p="savoury">Savoury</button>
+      <button role="tab" id="tab-drinks" aria-selected="false" aria-controls="p-drinks" data-p="drinks">Drinks</button>
     </div>
-  </div>
-</section>
-
-<section class="bake" id="bake">
-  <div class="wrap two flip">
-    <div class="reveal">
-      <p class="kicker pop">How it feels here</p>
-      <h2>The day's bake, on the clock.</h2>
-      <p class="sub">Come at the right minute and you meet the tray coming out. Tap a time to see what's warm.</p>
-      <div class="clock" role="tablist" aria-label="Bake times">
-        <button role="tab" class="on" aria-selected="true" data-t="0">5:30</button>
-        <button role="tab" aria-selected="false" data-t="1">7:00</button>
-        <button role="tab" aria-selected="false" data-t="2">9:30</button>
-        <button role="tab" aria-selected="false" data-t="3">12:00</button>
-      </div>
-      <div class="clock-out" aria-live="polite">
-        <div class="slot show" data-s="0"><h3>Sourdough comes out</h3><p>Crackling loaves cooling on the shelf, the whole street smells like toast.</p></div>
-        <div class="slot" data-s="1"><h3>Croissants and danishes</h3><p>The first butter trays land in the glass case. This is the quiet, golden hour.</p></div>
-        <div class="slot" data-s="2"><h3>Pancake stacks start</h3><p>Brunch is on: ricotta pancakes, garden smash and long flat whites.</p></div>
-        <div class="slot" data-s="3"><h3>Last trays, last slices</h3><p>The final batch of danishes and whatever sourdough is left. Then the awning rolls up at 2.</p></div>
-      </div>
-      <ul class="why">
-        <li><span aria-hidden="true">&#127806;</span>Dough rested for two nights</li>
-        <li><span aria-hidden="true">&#127800;</span>Fresh flowers on every table</li>
-        <li><span aria-hidden="true">&#9749;</span>Pink cups, slow mornings</li>
+    <div class="panel" id="p-sweet" role="tabpanel" aria-labelledby="tab-sweet">
+      <h3 class="ph3">Sweet</h3>
+      <ul class="items">
+        <li class="it a"><img data-swap="photo1" src="assets/01.jpg" width="1600" height="1067" alt="Butter croissants on a plate" loading="lazy"><div><b>Little Crumb Butter Croissant</b><p>Seventy-two flaky layers, shattering gold outside, soft honeycomb inside.</p><span class="badge">Baker's pick</span></div></li>
+        <li class="it b"><img data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Pancakes with strawberries and pistachio" loading="lazy"><div><b>Strawberry Cloud Pancakes</b><p>Fluffy stack, whipped cream, berries, pistachio crumb and warm maple.</p></div></li>
+        <li class="it c"><img data-swap="photo3" src="assets/03.jpg" width="1600" height="1067" alt="Pastry display case with danishes" loading="lazy"><div><b>Almond &amp; Plum Danish</b><p>Frangipane, roasted plum and flaked almonds on a buttery crown.</p></div></li>
       </ul>
     </div>
-    <figure class="portrait reveal"><img data-swap="photo8" src="assets/08.jpg" width="1067" height="1600" alt="Pink blossoms in a glass jar on a sunny table" loading="lazy"></figure>
+    <div class="panel" id="p-savoury" role="tabpanel" aria-labelledby="tab-savoury">
+      <h3 class="ph3">Savoury</h3>
+      <ul class="items">
+        <li class="it a"><img data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" alt="Avocado toast with tomatoes and feta" loading="lazy"><div><b>Garden Smash on Sourdough</b><p>Smashed avocado, blistered cherry tomato, whipped feta, micro herbs.</p><span class="badge">Brunch</span></div></li>
+        <li class="it b"><img src="assets/02.jpg" width="1600" height="1067" alt="Sourdough loaves on a wooden shelf" loading="lazy"><div><b>Wildflower Sourdough Loaf</b><p>Long-fermented, crackly crust. Sold whole or sliced until it's gone.</p><span class="badge">Take home</span></div></li>
+        <li class="it c"><img src="assets/03.jpg" width="1600" height="1067" alt="Glass case of pastries" loading="lazy"><div><b>Ham and Cheddar Croissant</b><p>Toasted in the oven, with a spoon of tomato relish.</p></div></li>
+      </ul>
+    </div>
+    <div class="panel" id="p-drinks" role="tabpanel" aria-labelledby="tab-drinks">
+      <h3 class="ph3">Drinks</h3>
+      <ul class="items">
+        <li class="it a"><img data-swap="photo7" src="assets/07.jpg" width="1067" height="1600" alt="Latte with leaf art in a blush pink cup" loading="lazy"><div><b>Blush Flat White</b><p>Silky milk, a leaf on top, served in our pink cups.</p><span class="badge">Coffee</span></div></li>
+        <li class="it b"><img src="assets/08.jpg" width="1067" height="1600" alt="Pink blossoms beside a glass of iced tea" loading="lazy"><div><b>Rose Iced Tea</b><p>Black tea, rose syrup and lemon over ice. Refills by the jug.</p></div></li>
+        <li class="it c"><img src="assets/06.jpg" width="1600" height="1067" alt="The bakehouse shopfront" loading="lazy"><div><b>Pot of Tea for Two</b><p>Stay as long as the pot lasts.</p></div></li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="gallery" aria-label="Gallery">
-  <div class="wrap">
-    <div class="head reveal"><p class="kicker">Gallery</p><h2>Little moments, big crumbs</h2></div>
-    <div class="mosaic">
-      <figure class="m1 reveal"><img data-swap="photo3" src="assets/03.jpg" width="1600" height="1067" alt="Glass case of pastries" loading="lazy"></figure>
-      <figure class="m2 reveal"><img data-swap="photo8" src="assets/08.jpg" width="1067" height="1600" alt="Blossoms in a jar" loading="lazy"></figure>
-      <figure class="m3 reveal"><img data-swap="photo2" src="assets/02.jpg" width="1600" height="1067" alt="Sourdough loaves" loading="lazy"></figure>
-      <figure class="m4 reveal"><img data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Pancakes" loading="lazy"></figure>
-      <figure class="m5 reveal"><img data-swap="photo6" src="assets/06.jpg" width="1600" height="1067" alt="Shopfront" loading="lazy"></figure>
-      <figure class="m6 reveal"><img data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" alt="Avocado toast" loading="lazy"></figure>
+<section class="story" id="story">
+  <div class="wrap two">
+    <figure class="scrap"><img src="assets/07.jpg" width="1067" height="1600" alt="Latte with leaf art in a blush pink cup" loading="lazy"><figcaption class="tag">Poured at 7, still warm at 2</figcaption></figure>
+    <div>
+      <p class="kicker">Our story</p>
+      <h2>A tiny oven, a big sweet tooth.</h2>
+      <p>Little Crumb started as one bench, one oven and a stubborn love of laminated dough. Today the dough still rests overnight, the jam is still cooked in small pots, and the first tray is still out before the street wakes up.</p>
+      <p>We bake for slow weekend brunches and for the quick coffee-and-pastry on the way to work. Come as you are, stay as long as the pot of tea lasts.</p>
+      <p class="note">Little note: the first tray is out by 5:30 am.</p>
     </div>
   </div>
 </section>
 
 <section class="reviews" id="reviews">
   <div class="wrap">
-    <div class="head reveal"><p class="kicker">Kind words</p><h2>Sweet things people said</h2><p class="sub small">Fictional sample reviews for this mockup.</p></div>
+    <div class="head reveal"><p class="kicker">Kind words</p><h2>Sweet things people said</h2></div>
     <div class="quotes">
       <blockquote class="reveal"><p>"I came for one croissant and left with a loaf, a danish and a plan to come back Saturday."</p><cite>Mia, sample review</cite></blockquote>
       <blockquote class="reveal"><p>"Prettiest brunch spot in the neighbourhood. The pancakes are a cloud."</p><cite>Jordan, sample review</cite></blockquote>
@@ -159,7 +140,7 @@
     <div class="reveal">
       <p class="kicker">Find us</p>
       <h2>Come say hi in <span data-swap="city">Sydney</span>.</h2>
-      <p class="addr">12 Placeholder Lane<br><span data-swap="city">Sydney</span> NSW 2000</p>
+      <p class="addr">12 Example Lane<br><span data-swap="city">Sydney</span> NSW 2000</p>
       <dl class="hrs">
         <dt>Hours</dt><dd data-swap="hours">7 am to 2 pm, every day</dd>
         <dt>Phone</dt><dd><a data-swap="phone" href="tel:+61200000000">(02) 0000 0000</a></dd>

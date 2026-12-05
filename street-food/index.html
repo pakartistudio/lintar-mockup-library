@@ -12,7 +12,7 @@
 <header class="nav" id="top">
   <a class="logo" href="#top"><span class="logo-dot"></span><span data-swap="name">Cheeky Tacos</span></a>
   <nav id="menu" class="links" aria-label="Main">
-    <a href="#menu-hl">Menu</a><a href="#story">Story</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a>
+    <a href="#menu-hl">Menu</a><a href="#combo">Combo</a><a href="#story">Story</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a>
     <a class="btn btn-lime nav-cta" href="#order">Order now</a>
   </nav>
   <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -21,86 +21,86 @@
 <main>
 <section class="hero">
   <div class="hero-text">
-    <p class="tag">Fast casual &middot; <span data-swap="city">Perth</span></p>
-    <h1>Tacos<br>with <em>attitude</em></h1>
-    <p class="lead">Charred tortillas, loud salsa, zero fuss. Order first, grab a red stool, eat in minutes.</p>
-    <div class="cta-row">
-      <a class="btn btn-lime" href="#order">Order now</a>
-      <a class="btn btn-ghost" href="#menu-hl">See the menu</a>
-    </div>
+    <p class="tag">Fast casual &middot; <span data-swap="city">Perth</span> foreshore</p>
+    <h1>Tacos <em>with attitude</em></h1>
+    <p class="lead">Order first, grab a red stool, eat in minutes.</p>
+    <div class="cta-row"><a class="btn btn-lime" href="#menu-hl">Order now</a><a class="btn btn-ghost" href="#combo">Build a combo</a></div>
   </div>
   <div class="hero-photo">
     <img data-swap="hero" src="assets/01.jpg" width="1600" height="1067" alt="Three charred tacos with salsa and lime on a red tray" fetchpriority="high">
     <div class="sticker s1" aria-hidden="true">Made<br>to<br>order</div>
-    <div class="sticker s2" aria-hidden="true">Extra<br>cheeky</div>
   </div>
 </section>
 <div class="hours-bar"><span>Open daily</span> <strong data-swap="hours">11 AM&ndash;9 PM</strong> <span class="dot"></span> <span>Call <b data-swap="phone">(08) 5550 0142</b></span></div>
 
-<div class="marquee" aria-hidden="true"><div class="track">
-  <span>Tacos</span><i>&#9733;</i><span>Burritos</span><i>&#9733;</i><span>Nachos</span><i>&#9733;</i><span>Churros</span><i>&#9733;</i><span>Fresh lime</span><i>&#9733;</i>
-  <span>Tacos</span><i>&#9733;</i><span>Burritos</span><i>&#9733;</i><span>Nachos</span><i>&#9733;</i><span>Churros</span><i>&#9733;</i><span>Fresh lime</span><i>&#9733;</i>
-</div></div>
+<section class="menu" id="menu-hl">
+  <div class="sec-head"><p class="tag">Order first</p><h2>The loud <span class="hl">menu</span></h2><p class="sample">Tap + Add to start your bag.</p></div>
+  <ul class="items">
+<li class="it i-red"><img data-swap="photo1" src="assets/01.jpg" width="1600" height="1067" alt="Three charred tacos with salsa and lime" loading="lazy"><div class="it-b"><h3>Trio Cheeky <em class="pop">Fave</em></h3><p>Three charred corn tacos, grilled pork, pico, coriander, lime wedge.</p></div><div class="it-r"><span class="price">$14</span><button class="add" data-item="Trio Cheeky" data-price="14" aria-label="Add Trio Cheeky">+ Add</button></div></li>
+<li class="it i-lime"><img data-swap="photo2" src="assets/02.jpg" width="1600" height="1067" alt="Griddled burrito cut in half" loading="lazy"><div class="it-b"><h3>Big Mouth Burrito</h3><p>Pressed and griddled, rice, black beans, green salsa, a lot of attitude.</p></div><div class="it-r"><span class="price">$15</span><button class="add" data-item="Big Mouth Burrito" data-price="15" aria-label="Add Big Mouth Burrito">+ Add</button></div></li>
+<li class="it i-blue"><img data-swap="photo3" src="assets/03.jpg" width="1600" height="1067" alt="Loaded nachos" loading="lazy"><div class="it-b"><h3>Nacho Problem</h3><p>Crisp chips, melted cheese, jalape&ntilde;os, lime crema, house salsa.</p></div><div class="it-r"><span class="price">$13</span><button class="add" data-item="Nacho Problem" data-price="13" aria-label="Add Nacho Problem">+ Add</button></div></li>
+<li class="it i-red"><img data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" alt="Limes and three salsas" loading="lazy"><div class="it-b"><h3>Salsa Flight</h3><p>Red, green and hot-hot-hot, with a pile of limes for the brave.</p></div><div class="it-r"><span class="price">$6</span><button class="add" data-item="Salsa Flight" data-price="6" aria-label="Add Salsa Flight">+ Add</button></div></li>
+<li class="it i-lime"><img data-swap="photo8" src="assets/08.jpg" width="1600" height="1067" alt="Iced lime drink" loading="lazy"><div class="it-b"><h3>Lime Fizz</h3><p>Fresh-squeezed lime, ice, sparkling water. Loud and cold.</p></div><div class="it-r"><span class="price">$5</span><button class="add" data-item="Lime Fizz" data-price="5" aria-label="Add Lime Fizz">+ Add</button></div></li>
+<li class="it i-blue"><img data-swap="photo7" src="assets/07.jpg" width="1600" height="1067" alt="Churros with chocolate dip" loading="lazy"><div class="it-b"><h3>Churro Sticks</h3><p>Cinnamon sugar, hot from the fryer, chocolate dip on the side.</p></div><div class="it-r"><span class="price">$8</span><button class="add" data-item="Churro Sticks" data-price="8" aria-label="Add Churro Sticks">+ Add</button></div></li>
+  </ul>
+  <div class="bag-bar" aria-live="polite"><span><b>Your bag:</b> <span id="bag">nothing yet</span></span><span class="tot">Total <b id="tot">$0</b></span><a class="btn btn-lime" href="#order">Checkout</a></div>
+</section>
+
+<section class="combo" id="combo">
+  <div class="sec-head"><p class="tag dark">Build your combo</p><h2>Pick <span class="hl2">three</span>, done</h2></div>
+  <form class="cb" onsubmit="return false">
+    <fieldset><legend><span class="step">1</span> Main</legend>
+      <label class="chip"><input type="radio" name="m" value="14" data-n="Trio Cheeky" checked><span>Trio Cheeky <b>$14</b></span></label>
+      <label class="chip"><input type="radio" name="m" value="15" data-n="Big Mouth Burrito"><span>Big Mouth Burrito <b>$15</b></span></label>
+      <label class="chip"><input type="radio" name="m" value="13" data-n="Nacho Problem"><span>Nacho Problem <b>$13</b></span></label>
+    </fieldset>
+    <fieldset><legend><span class="step">2</span> Side</legend>
+      <label class="chip"><input type="radio" name="s" value="0" data-n="" checked><span>No side <b>$0</b></span></label>
+      <label class="chip"><input type="radio" name="s" value="6" data-n="Salsa Flight"><span>Salsa Flight <b>+$6</b></span></label>
+      <label class="chip"><input type="radio" name="s" value="8" data-n="Churro Sticks"><span>Churro Sticks <b>+$8</b></span></label>
+    </fieldset>
+    <fieldset><legend><span class="step">3</span> Drink</legend>
+      <label class="chip"><input type="radio" name="d" value="0" data-n="" checked><span>No drink <b>$0</b></span></label>
+      <label class="chip"><input type="radio" name="d" value="5" data-n="Lime Fizz"><span>Lime Fizz <b>+$5</b></span></label>
+    </fieldset>
+    <div class="cb-out"><p id="cb-sum">Trio Cheeky</p><p class="cb-tot"><b id="cb-tot">$14</b></p><button class="btn btn-lime" id="cb-add" type="button">Add combo to bag</button></div>
+  </form>
+</section>
 
 <section class="story" id="story">
-  <div class="story-img reveal"><img data-swap="photo7" src="assets/07.jpg" width="1067" height="1600" alt="Cinnamon sugar churros with chocolate dip" loading="lazy"><span class="blob">Dip<br>it!</span></div>
-  <div class="story-text reveal">
+  <div class="story-img"><img data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Cobalt tiled counter and red stools inside" loading="lazy"><span class="blob">Red<br>stools</span></div>
+  <div class="story-text">
     <p class="tag dark">Our story</p>
     <h2>Born loud on the <span class="hl">foreshore</span></h2>
     <p>Cheeky Tacos started as a hatch in the wall and a rule: nothing sits under a heat lamp. Everything is pressed, charred and built when you order, then handed over the counter while the tortilla is still blistering.</p>
     <p>We make salsa twice a day, squeeze limes by the crate and keep the music a little too loud. Come hungry, leave a bit cheekier.</p>
-    <ul class="facts"><li><b>3</b> salsas, made twice daily</li><li><b>0</b> heat lamps</li><li><b>5 min</b> average order to hand</li></ul>
-  </div>
-</section>
-
-<section class="menu" id="menu-hl">
-  <div class="sec-head"><p class="tag">Order first</p><h2>The loud <span class="hl">favourites</span></h2></div>
-  <div class="cards">
-    <article class="card c-red reveal"><img data-swap="photo1" src="assets/01.jpg" width="1600" height="1067" alt="Tacos" loading="lazy"><div><h3>Trio Cheeky</h3><p>Three charred corn tacos, grilled pork, pico, coriander, lime wedge.</p><button class="add" data-item="Trio Cheeky">+ Add</button></div></article>
-    <article class="card c-lime reveal"><img data-swap="photo2" src="assets/02.jpg" width="1600" height="1067" alt="Burritos" loading="lazy"><div><h3>Big Mouth Burrito</h3><p>Pressed and griddled, rice, black beans, green salsa, a lot of attitude.</p><button class="add" data-item="Big Mouth Burrito">+ Add</button></div></article>
-    <article class="card c-blue reveal"><img data-swap="photo3" src="assets/03.jpg" width="1600" height="1067" alt="Loaded nachos" loading="lazy"><div><h3>Nacho Problem</h3><p>Crisp chips, melted cheese, jalape&ntilde;os, lime crema, house salsa.</p><button class="add" data-item="Nacho Problem">+ Add</button></div></article>
-    <article class="card c-red reveal"><img data-swap="photo4" src="assets/04.jpg" width="1600" height="1067" alt="Limes and salsa" loading="lazy"><div><h3>Salsa Flight</h3><p>Red, green and hot-hot-hot, with a pile of limes for the brave.</p><button class="add" data-item="Salsa Flight">+ Add</button></div></article>
-    <article class="card c-lime reveal"><img data-swap="photo8" src="assets/08.jpg" width="1067" height="1600" alt="Iced lime drink" loading="lazy"><div><h3>Lime Fizz</h3><p>Fresh-squeezed lime, ice, sparkling water. Loud and cold.</p><button class="add" data-item="Lime Fizz">+ Add</button></div></article>
-    <article class="card c-blue reveal"><img data-swap="photo7" src="assets/07.jpg" width="1067" height="1600" alt="Churros" loading="lazy"><div><h3>Churro Sticks</h3><p>Cinnamon sugar, hot from the fryer, chocolate dip on the side.</p><button class="add" data-item="Churro Sticks">+ Add</button></div></article>
-  </div>
-</section>
-
-<section class="why">
-  <div class="sec-head"><p class="tag dark">Why Cheeky</p><h2>Built for <span class="hl2">fast</span></h2></div>
-  <div class="why-grid">
-    <div class="why-i reveal"><span class="num">01</span><h3>Order first</h3><p>Tap, pay at the counter, no queue maze. Your name goes on the board.</p></div>
-    <div class="why-i reveal"><span class="num">02</span><h3>Made to order</h3><p>Tortillas hit the griddle when you do. Never pre-made.</p></div>
-    <div class="why-i reveal"><span class="num">03</span><h3>Loud on purpose</h3><p>Cobalt tiles, red stools, lime everything. You will remember us.</p></div>
-    <div class="why-i reveal"><span class="num">04</span><h3>Take it to the water</h3><p>Grab a bag and eat on the foreshore with the city behind you.</p></div>
+    <p class="note"><b>0</b> heat lamps. Not one.</p>
   </div>
 </section>
 
 <section class="gallery" id="gallery">
-  <div class="sec-head"><p class="tag">The scene</p><h2>Red stools, <span class="hl">blue tiles</span></h2></div>
   <div class="mosaic">
-    <figure class="m1 reveal"><img data-swap="photo5" src="assets/05.jpg" width="1600" height="1067" alt="Cobalt tiled counter and red stools inside" loading="lazy"></figure>
-    <figure class="m2 reveal"><img data-swap="photo6" src="assets/06.jpg" width="1600" height="1067" alt="The order hatch with red awning" loading="lazy"></figure>
-    <figure class="m3 reveal"><img src="assets/03.jpg" width="1600" height="1067" alt="Nachos close up" loading="lazy"></figure>
-    <figure class="m4 reveal"><img src="assets/04.jpg" width="1600" height="1067" alt="Fresh limes" loading="lazy"></figure>
+    <figure class="m1"><img data-swap="photo6" src="assets/06.jpg" width="1600" height="1067" alt="The order hatch with red awning" loading="lazy"></figure>
+    <figure class="m2"><img src="assets/03.jpg" width="1600" height="1067" alt="Nachos close up" loading="lazy"></figure>
+    <figure class="m3"><img src="assets/04.jpg" width="1600" height="1067" alt="Fresh limes" loading="lazy"></figure>
   </div>
 </section>
 
 <section class="reviews" id="reviews">
-  <div class="sec-head"><p class="tag dark">Fictional sample reviews</p><h2>Loud <span class="hl">praise</span></h2></div>
+  <div class="sec-head"><p class="tag dark">Straight from the queue</p><h2>Loud <span class="hl">praise</span></h2></div>
   <div class="rev-grid">
-    <blockquote class="reveal"><p>&ldquo;Best tacos I have had by the water. Crispy edges, big flavour, done in minutes.&rdquo;</p><cite>Sample customer A</cite></blockquote>
-    <blockquote class="reveal"><p>&ldquo;The burrito is the size of my arm. The lime fizz saved a hot afternoon.&rdquo;</p><cite>Sample customer B</cite></blockquote>
-    <blockquote class="reveal"><p>&ldquo;Order first is genius. Walked up, name on the board, tacos in hand.&rdquo;</p><cite>Sample customer C</cite></blockquote>
+    <blockquote><p>&ldquo;Best tacos I have had by the water. Crispy edges, big flavour, done in minutes.&rdquo;</p><cite>Sample customer A</cite></blockquote>
+    <blockquote><p>&ldquo;The burrito is the size of my arm. The lime fizz saved a hot afternoon.&rdquo;</p><cite>Sample customer B</cite></blockquote>
+    <blockquote><p>&ldquo;Order first is genius. Walked up, name on the board, tacos in hand.&rdquo;</p><cite>Sample customer C</cite></blockquote>
   </div>
 </section>
-
 <section class="order" id="order">
   <div class="order-in">
     <div class="order-text">
       <p class="tag">Order first</p>
       <h2>Build your <span class="hl">bag</span></h2>
-      <p>Tap + Add on any dish above, or pick below. We will have it ready at the hatch.</p>
-      <div class="basket" aria-live="polite"><b>Your bag:</b> <span id="bag">nothing yet</span></div>
+      <p>Whatever is in your bag goes here. We will have it ready at the hatch.</p>
+      <div class="basket"><b>Your bag:</b> <span id="bag2">nothing yet</span></div>
     </div>
     <form class="form" action="#" onsubmit="return false">
       <label>Name<input type="text" placeholder="Your name" autocomplete="name"></label>

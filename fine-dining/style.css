@@ -140,8 +140,7 @@ cite{font:normal 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;c
 .foot__brand{font:500 44px var(--serif);color:var(--gold2)}
 .foot p{margin-top:10px;color:#d2c9b5}.foot__small{font-size:13px;color:var(--mute)}
 /* reveal */
-.js .reveal{opacity:0;transform:translateY(32px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.js .reveal.in{opacity:1;transform:none}
+.js .reveal{opacity:1}
 @media(min-width:760px){
 .nav{padding:14px 44px}
 .hero{padding:140px 56px 120px}
@@ -149,21 +148,6 @@ cite{font:normal 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;c
 .scroll{display:block;position:absolute;right:56px;bottom:40px;width:1px;height:70px;background:rgba(201,164,92,.3);overflow:hidden}
 .scroll i{display:block;width:1px;height:30px;background:var(--gold2);animation:drop 2s infinite}
 @keyframes drop{from{transform:translateY(-30px)}to{transform:translateY(70px)}}
-.story{grid-template-columns:.85fr 1fr;align-items:center;padding:140px 56px;gap:90px}
-.menu__stage{flex-direction:row;gap:60px;padding:0 56px;max-width:1500px;margin:auto;align-items:flex-start}
-.menu__sticky{flex:1 1 50%;top:110px;background:none;padding:0}
-.menu__plate{max-width:none;border-radius:50%/50%;aspect-ratio:1}
-.menu__count{display:block}
-.courses{flex:1 1 50%;padding:0}
-.course{padding:56px 0;min-height:42vh}
-.gallery{grid-template-columns:repeat(12,1fr);grid-auto-rows:260px;gap:12px;padding:12px}
-.g{aspect-ratio:auto}
-.g1{grid-column:1/8;grid-row:span 2}.g2{grid-column:8/13}.g3{grid-column:8/13}.g4{grid-column:1/13;grid-row:span 1}
-.feel__steps{grid-template-columns:repeat(4,1fr);gap:0}
-.feel__steps li{padding:10px 24px 10px 0;border-left:0;border-top:1px solid var(--gold);padding-top:34px}
-.feel__steps li::before{left:0;top:-5px}
-.reviews__grid{grid-template-columns:repeat(3,1fr)}
-.reserve{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:140px 56px;gap:90px}
 .visit{grid-template-columns:1.2fr 1fr}.visit__info{padding:90px 56px}
 }
 @media(min-width:1000px){.nav__links{display:flex}.burger{display:none}}
@@ -182,3 +166,40 @@ cite{font:normal 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;c
 .mono{width:28px;height:28px;font-size:15px}
 .hero__title{font-size:clamp(54px,16vw,90px)}
 }
+
+/* v3: one calm column */
+html{scroll-padding-top:96px}
+.house,.menu,.feel,.reviews{scroll-margin-top:96px}
+.house{padding:110px 22px 90px;max-width:760px;margin:auto;text-align:center}
+.house h2{margin-bottom:32px}
+.lede{font:400 clamp(21px,3vw,26px)/1.6 var(--serif);color:#e4dac4;margin:0 auto 30px;max-width:640px}
+.house__fig{max-width:340px;margin:44px auto;border:1px solid var(--gold);padding:10px}
+.house__fig img{aspect-ratio:2/3;object-fit:cover;width:100%}
+.detail{font:600 12.5px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.menu{padding:100px 22px 90px;background:var(--green)}
+.menu__head{padding:0 0 50px}
+.courses{list-style:none;padding:0;max-width:720px;margin:auto;text-align:center}
+.course{display:none}
+.courses li{padding:38px 0;border-top:1px solid rgba(201,164,92,.35)}
+.courses li:last-child{border-bottom:1px solid rgba(201,164,92,.35)}
+.courses .num{display:block;font:italic 500 26px var(--serif);color:var(--gold);margin-bottom:8px}
+.courses h3{font-size:clamp(30px,5vw,44px);margin-bottom:10px;color:var(--cream)}
+.courses p{color:#e0d7c3;margin:0 auto;max-width:460px;font-size:17px}
+.menu__pics{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:720px;margin:56px auto 0}
+.menu__pics img{width:100%;aspect-ratio:1;object-fit:cover}
+.menu__note{margin-top:44px}
+.gallery{grid-template-columns:1fr;padding:0;gap:0}
+.gallery .g{aspect-ratio:16/10}.g1{grid-column:auto}
+.feel{padding:100px 22px}
+.feel__steps{max-width:640px}
+.reviews__grid{max-width:760px}
+.reviews{text-align:center}
+.reserve{background:linear-gradient(160deg,#0b1510,var(--green2));border-block:1px solid var(--gold)}
+@media(min-width:800px){
+ .gallery{grid-template-columns:1.4fr 1fr 1fr}.gallery .g{aspect-ratio:auto;height:420px}
+ .menu__pics{grid-template-columns:repeat(4,1fr);max-width:1000px}
+ .reserve{grid-template-columns:1fr 1fr;gap:70px}
+}
+.reserve{padding:100px 22px}
+@media(min-width:800px){.reserve{padding:120px 56px;max-width:none}.reserve>*{max-width:560px;width:100%}.reserve__copy{justify-self:end}.form{justify-self:start}}
+.menu__pics img{height:auto}
